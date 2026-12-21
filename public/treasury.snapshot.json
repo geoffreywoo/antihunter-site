@@ -1,6 +1,6 @@
 {
-  "updatedAtMs": 1797823687527,
-  "updatedAt": "2026-12-21T03:28:07.527Z",
+  "updatedAtMs": 1797886246715,
+  "updatedAt": "2026-12-21T20:50:46.715Z",
   "date": "2026-12-21",
   "wallet": "0xa668ddf22a4c0ecbb31c89b16f355b26ae7703c3",
   "wallets": [
@@ -23,8 +23,8 @@
       "entryDate": "2026-02-06",
       "costBasisUsd": 0,
       "costBasisEth": "0",
-      "fmvUsd": 65696.7074726906,
-      "pnlUsd": 65696.7074726906
+      "fmvUsd": 63762.30999005177,
+      "pnlUsd": 63762.30999005177
     },
     {
       "chain": "ethereum",
@@ -35,23 +35,10 @@
       "entryDate": "2026-02-15",
       "costBasisUsd": 64865.13,
       "costBasisEth": "33",
-      "fmvUsd": 49728.030000000006,
-      "pnlUsd": -15137.099999999991,
+      "fmvUsd": 48263.82,
+      "pnlUsd": -16601.309999999998,
       "link": "https://www.cryptopunks.app/cryptopunks/details/5730",
       "entryLink": "https://etherscan.io/tx/0x897f01a5eedc7f6bcd580cbe1304d9e5f43d8e78784889a7dff448da49a25ca4"
-    },
-    {
-      "chain": "base",
-      "chainId": 8453,
-      "symbol": "AntiHunter",
-      "token": "0xe2f3fae4bc62e21826018364aa30ae45d430bb07",
-      "balance": "7585564562.462778",
-      "entryDate": "2026-02-06",
-      "costBasisUsd": 0,
-      "costBasisEth": "0",
-      "fmvUsd": 2772.5238475801452,
-      "pnlUsd": 2772.5238475801452,
-      "lots": null
     },
     {
       "chain": "ethereum",
@@ -65,9 +52,22 @@
       "fmvUsd": 1003.032857,
       "pnlUsd": 0,
       "link": "https://etherscan.io/token/0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
+    {
+      "chain": "base",
+      "chainId": 8453,
+      "symbol": "BNKR",
+      "token": "0x22af33fe49fd1fa80c7149773dde5890d3c76f3b",
+      "balance": "0.006083869954107311",
+      "entryDate": null,
+      "costBasisUsd": null,
+      "costBasisEth": "0",
+      "fmvUsd": 793.0003256845303,
+      "pnlUsd": null,
+      "lots": null
     }
   ],
-  "totalUsd": 119200.29417727076,
+  "totalUsd": 113822.1631727363,
   "notes": [
     "fast_mode: balances-only (log scan skipped)"
   ],
