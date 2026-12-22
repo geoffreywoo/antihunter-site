@@ -1,6 +1,6 @@
 {
-  "updatedAtMs": 1797915746474,
-  "updatedAt": "2026-12-22T05:02:26.474Z",
+  "updatedAtMs": 1797965323758,
+  "updatedAt": "2026-12-22T18:48:43.758Z",
   "date": "2026-12-22",
   "wallet": "0xa668ddf22a4c0ecbb31c89b16f355b26ae7703c3",
   "wallets": [
@@ -23,8 +23,8 @@
       "entryDate": "2026-02-06",
       "costBasisUsd": 0,
       "costBasisEth": "0",
-      "fmvUsd": 65062.80755388129,
-      "pnlUsd": 65062.80755388129
+      "fmvUsd": 64097.134706451725,
+      "pnlUsd": 64097.134706451725
     },
     {
       "chain": "ethereum",
@@ -35,8 +35,8 @@
       "entryDate": "2026-02-15",
       "costBasisUsd": 64865.13,
       "costBasisEth": "33",
-      "fmvUsd": 49248.21,
-      "pnlUsd": -15616.919999999998,
+      "fmvUsd": 48517.26,
+      "pnlUsd": -16347.869999999995,
       "link": "https://www.cryptopunks.app/cryptopunks/details/5730",
       "entryLink": "https://etherscan.io/tx/0x897f01a5eedc7f6bcd580cbe1304d9e5f43d8e78784889a7dff448da49a25ca4"
     },
@@ -52,22 +52,9 @@
       "fmvUsd": 1003.032857,
       "pnlUsd": 0,
       "link": "https://etherscan.io/token/0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
-    },
-    {
-      "chain": "base",
-      "chainId": 8453,
-      "symbol": "BNKR",
-      "token": "0x22af33fe49fd1fa80c7149773dde5890d3c76f3b",
-      "balance": "0.006083869954107311",
-      "entryDate": null,
-      "costBasisUsd": null,
-      "costBasisEth": "0",
-      "fmvUsd": 793.0003256845303,
-      "pnlUsd": null,
-      "lots": null
     }
   ],
-  "totalUsd": 116107.05073656581,
+  "totalUsd": 113617.42756345173,
   "notes": [
     "fast_mode: balances-only (log scan skipped)"
   ],
