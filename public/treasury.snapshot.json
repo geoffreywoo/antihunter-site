@@ -1,6 +1,6 @@
 {
-  "updatedAtMs": 1798343124328,
-  "updatedAt": "2026-12-27T03:45:24.328Z",
+  "updatedAtMs": 1798393757847,
+  "updatedAt": "2026-12-27T17:49:17.847Z",
   "date": "2026-12-27",
   "wallet": "0xa668ddf22a4c0ecbb31c89b16f355b26ae7703c3",
   "wallets": [
@@ -23,8 +23,8 @@
       "entryDate": "2026-02-06",
       "costBasisUsd": 0,
       "costBasisEth": "0",
-      "fmvUsd": 68785.11670573398,
-      "pnlUsd": 68785.11670573398
+      "fmvUsd": 69672.3150102573,
+      "pnlUsd": 69672.3150102573
     },
     {
       "chain": "ethereum",
@@ -35,23 +35,10 @@
       "entryDate": "2026-02-15",
       "costBasisUsd": 64865.13,
       "costBasisEth": "33",
-      "fmvUsd": 52065.75,
-      "pnlUsd": -12799.379999999997,
+      "fmvUsd": 52737.299999999996,
+      "pnlUsd": -12127.830000000002,
       "link": "https://www.cryptopunks.app/cryptopunks/details/5730",
       "entryLink": "https://etherscan.io/tx/0x897f01a5eedc7f6bcd580cbe1304d9e5f43d8e78784889a7dff448da49a25ca4"
-    },
-    {
-      "chain": "base",
-      "chainId": 8453,
-      "symbol": "AntiHunter",
-      "token": "0xe2f3fae4bc62e21826018364aa30ae45d430bb07",
-      "balance": "7585564562.462778",
-      "entryDate": "2026-02-06",
-      "costBasisUsd": 0,
-      "costBasisEth": "0",
-      "fmvUsd": 2862.033509417206,
-      "pnlUsd": 2862.033509417206,
-      "lots": null
     },
     {
       "chain": "ethereum",
@@ -67,7 +54,7 @@
       "link": "https://etherscan.io/token/0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     }
   ],
-  "totalUsd": 124715.93307215118,
+  "totalUsd": 123412.64786725728,
   "notes": [
     "fast_mode: balances-only (log scan skipped)"
   ],
