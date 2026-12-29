@@ -1,7 +1,7 @@
 {
-  "updatedAtMs": 1798495243988,
-  "updatedAt": "2026-12-28T22:00:43.988Z",
-  "date": "2026-12-28",
+  "updatedAtMs": 1798522176176,
+  "updatedAt": "2026-12-29T05:29:36.176Z",
+  "date": "2026-12-29",
   "wallet": "0xa668ddf22a4c0ecbb31c89b16f355b26ae7703c3",
   "wallets": [
     "0xa668ddf22a4c0ecbb31c89b16f355b26ae7703c3",
@@ -23,8 +23,8 @@
       "entryDate": "2026-02-06",
       "costBasisUsd": 0,
       "costBasisEth": "0",
-      "fmvUsd": 67910.56152201221,
-      "pnlUsd": 67910.56152201221
+      "fmvUsd": 68918.08745899178,
+      "pnlUsd": 68918.08745899178
     },
     {
       "chain": "ethereum",
@@ -35,8 +35,8 @@
       "entryDate": "2026-02-15",
       "costBasisUsd": 64865.13,
       "costBasisEth": "33",
-      "fmvUsd": 51403.770000000004,
-      "pnlUsd": -13461.359999999993,
+      "fmvUsd": 52166.4,
+      "pnlUsd": -12698.729999999996,
       "link": "https://www.cryptopunks.app/cryptopunks/details/5730",
       "entryLink": "https://etherscan.io/tx/0x897f01a5eedc7f6bcd580cbe1304d9e5f43d8e78784889a7dff448da49a25ca4"
     },
@@ -54,7 +54,7 @@
       "link": "https://etherscan.io/token/0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     }
   ],
-  "totalUsd": 120317.36437901222,
+  "totalUsd": 122087.52031599179,
   "notes": [
     "fast_mode: balances-only (log scan skipped)"
   ],
